@@ -1,0 +1,8 @@
+# Template konfigurasi signing key rilis Android.
+# Salin berkas ini ke 'android/key.properties' pada proyek asli dan isi dengan kredensial keystore rilis Anda.
+# PENTING: Jangan commit berkas 'android/key.properties' ke repository publik!
+
+storePassword=password_keystore_anda
+keyPassword=password_key_anda
+keyAlias=alias_key_anda
+storeFile=../keystore/release-key.jks

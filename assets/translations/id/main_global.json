@@ -1,0 +1,468 @@
+{
+  "button_global": {
+    "next": "Selanjutnya",
+    "continue": "Lanjutkan",
+    "proccess": "Proses",
+    "proccessing": "Memproses",
+    "finish": "Selesai",
+    "save": "Simpan",
+    "back": "Kembali",
+    "close": "Tutup",
+    "close_app": "Tutup Aplikasi",
+    "send": "Kirim",
+    "declined": "Tolak",
+    "cancel": "Batalkan",
+    "waiting": "Tunggu",
+    "refresh": "Segarkan",
+    "reload": "Muat ulang",
+    "add": "Tambah",
+    "change": "Ubah",
+    "delete": "Hapus",
+    "edit": "Edit",
+    "try_again": "Coba lagi",
+    "use": "Pakai",
+    "update": "Perbarui",
+    "copy": "Salin",
+    "share": "Bagikan",
+    "open_link": "Buka link pendaftaran",
+
+    "ask_permission": "Minta izin",
+    "open_setting": "Buka pengaturan",
+    "see_order": "Lihat pesanan",
+    "see_detail": "Lihat detail",
+    "add_addon": "Tambahkan ekstra?",
+
+    "complete_profile": "Lengkapi profil",
+    "force_accept_order": "Tetap terima",
+
+    "open_camera": "Ambil foto dari kamera",
+    "open_gallery": "Ambil foto dari galeri",
+
+    "open_navigation": "Buka navigasi",
+    "activation_home": "Rumah",
+    "activation_office": "Kantor",
+    "pay_now": "Bayar sekarang",
+    "cancel_order": "Batalkan pesanan",
+    "contact_partner": "Hubungi mitra"
+  },
+  "labels_global": {
+    "all": "Semua",
+    "loading": "Memuat...",
+    "uploading": "Mengunggah...",
+    "select_all": "Pilih semua",
+    "hint_countrycode": "Ketik nama atau kode negara",
+    "label_popularcountry": "Negara populer",
+    "label_allcountry": "Semua negara",
+    "label_emergencybutton": "Darurat",
+    "label_estimate_order": "Estimasi",
+    "others_count": "+{count} lainnya",
+    "label_durationminutes_order": "Menit",
+    "label_income_order": "Pendapatan",
+    "country_not_found": "Negara tidak ditemukan",
+    "check_before_agree": "Harap centang sebelum menyetujui",
+    "setting_item": "Item Pengaturan",
+    "online": "Online",
+    "offline": "Offline",
+    "other": "Lainnya",
+    "no_reason": "Tidak ada alasan",
+    "duration_minutes_count": "{duration} Menit"
+  },
+  "info_global": {
+    "warning_validatorfilldata": "Harap isi data berikut",
+    "warning_validatorchooseone": "Harap pilih data berikut",
+    "warning_validatorchooseoption": "Harap pilih salah satu opsi",
+    "warning_validatorcheckbox": "Harap centang data berikut",
+    "warning_validatoremail": "Harap masukkan format E-Mail dengan benar",
+    "warning_validationinputnumber": "Harap masukkan lebih dari {inputLength} angka",
+    "warning_validationinputcharacter": "Harap masukkan lebih dari {inputLength} karakter",
+    "warning_validationinputmaxcharacter": "Harap masukkan kurang dari {inputLength} karakter",
+    "warning_validationinputamount_min": "Min. {amount}",
+    "warning_validationinputamount_max": "Maks. {amount}"
+  },
+  "status_service": {
+    "new": "Baru",
+    "waiting_payment": "Menunggu pembayaran",
+    "paid": "Sudah dibayar",
+    "scheduled": "Terjadwal",
+    "otw_pickup": "Menuju lokasi jemput",
+    "otw_location": "Menuju lokasi",
+    "arrived_pickup": "Sampai di lokasi jemput",
+    "arrived_location": "Sampai di lokasi",
+    "start_anterin": "Mulai anterin",
+    "in_progress": "Sedang mengerjakan",
+    "completed": "Selesai",
+    "canceled": "Dibatalkan",
+    "rejected": "Ditolak",
+    "expired": "Kadaluarsa",
+    "loading": "Memuat..."
+  },
+  "status_addons": {
+    "initial": "Initial",
+    "need_payment": "Perlu dibayar",
+    "paid": "Sudah dibayar",
+    "unpaid": "Tidak dibayar",
+    "refunded": "Dikembalikan",
+    "total": "Total"
+  },
+
+
+
+
+  "enum_registrationstatus": {
+    "not_registered": "Belum terdaftar",
+    "pending": "Aktivasi ditinjau",
+    "active": "Aktif",
+    "inactive": "Nonaktif",
+    "rejected": "Aktivasi ditolak",
+    "suspend": "Dibatasi",
+    "banned": "Ditangguhkan",
+    "comingsoon": "Akan datang"
+  },
+
+  "enum_googlemapsstate": {
+    "initial": "Menginisiasi...",
+    "loading": "Mencari Alamat...",
+    "loadingPosition": "Mencari posisi Kamu...",
+    "success": "Alamat Ditemukan!",
+    "failed": "Alamat Tidak Ditemukan!",
+    "onSearch": "Mencari Alamat"
+  },
+
+  "enum_googlemapsupdatestate": {
+    "idle": "Menginisiasi...",
+    "loadingPosition": "Mencari posisi Kamu...",
+    "loadingPolyline": "Mencari rute Kamu..."
+  },
+
+  "enum_mapsearchtechnology": {
+    "openStreetMap": "Cari",
+    "googleMaps": "Cari"
+  },
+
+
+
+
+
+  "card_loadingstate": {
+    "paginator_pulltorefresh": "Tarik ke atas untuk memuat data",
+    "paginator_releasetorefresh": "Lepasin untuk memuat data",
+    "paginator_loadfailed": "Gagal memuat data nih!",
+    "paginator_nomoredata_title": "Wah, udah sampai paling bawah!",
+    "paginator_nomoredata_description": "Keren, kamu udah jelajahi semuanya",
+    "loading_title": "Tunggu sebentar...",
+    "loading_longer_title": "Sepertinya memerlukan\nwaktu lebih lama...",
+    "title_loadwebview": "Memuat halaman..."
+  },
+  "card_emptystate": {
+    "title": "Data tidak ditemukan :(",
+    "description": "Sistem tidak dapat menemukan data yang kamu minta"
+  },
+  "card_emptystatesurface": {
+    "title": "Belum ada pesanan nih",
+    "description": "Sabar dan tetap optimis yaa. Rezeki ga bakalan ketuker kok!",
+    "title_activateservice": "Aktifkan layanan",
+    "description_activateservice": "Kamu belum aktifin layanan apapun. Daftar sekarang dan kejar pesanan!",
+    "title_notaskavailable": "Belum ada tugas nih",
+    "description_notaskavailable": "Ambil pesanan yang masuk untuk dapatkan tugas kamu."
+  },
+  "card_emptystatepurple": {
+    "title": "Belum ada pesanan apapun.",
+    "description": "Pesanan yang selesai kamu kerjain akan muncul di sini."
+  },
+  "card_failedstate": {
+    "title": "Gagal memuat data"
+  },
+  "dialog_permission": {
+    "header_locationdisable": "GPS Non-Aktif",
+    "description_locationdisable": "GPS Anda Non-Aktif. Perangkat Anda tidak dapat mengambil lokasi Anda saat ini. Mohon aktifkan GPS Anda",
+    "header_locationdenied": "Izin lokasi tidak diberikan",
+    "description_locationdenied": "Kami tidak bisa mengambil lokasi Anda saat ini. Mohon klik tombol \"Minta Izin\" dan pilih \"Saat Aplikasi Digunakan\" agar kami dapat mengakses lokasi Anda",
+    "header_locationdeniedforever": "Izin lokasi ditolak permanen",
+    "description_locationdeniedforever": "Kami tidak bisa mengambil lokasi Anda saat ini. Mohon ubah perizinan Lokasi dan pilih \"Saat Aplikasi Digunakan\" agar kami dapat mengakses lokasi Anda",
+    "header_locationunabletodetermine": "Gagal mengidentifikasi izin lokasi",
+    "description_locationunabletodetermine": "Izin Lokasi tidak bisa diidentifikasi! Kami tidak bisa mengambil lokasi Anda saat ini. Mohon ubah perizinan Lokasi dan pilih \"Saat Aplikasi Digunakan\" agar kami dapat mengakses lokasi Anda",
+    "header_notificationdenied": "Izin notifikasi tidak diberikan",
+    "description_notificationdenied": "Kami tidak bisa mengirimkan notifikasi ke perangkat Anda. Mohon ubah perizinan Notifikasi dan pilih \"Izinkan\" agar kami dapat memberikan pemberitahuan melalui notifikasi kepada Anda",
+    "header_notificationfirebasedenied": "Izin notifikasi tidak diberikan",
+    "description_notificationfirebasedenied": "Kami tidak bisa mengirimkan notifikasi ke perangkat Anda. Mohon ubah perizinan Notifikasi dan pilih \"Izinkan\" agar kami dapat memberikan pemberitahuan melalui notifikasi kepada Anda",
+    "header_cameradenied": "Izin kamera tidak diberikan",
+    "description_cameradenied": "Aplikasi tidak bisa menggunakan kamera Anda. Mohon ubah perizinan kamera dan pilih \"Izinkan\" agar kami dapat mengambil foto Anda menggunakan kamera.",
+    "header_gallerydenied": "Izin galeri tidak diberikan",
+    "description_gallerydenied": "Aplikasi tidak bisa menggakses galeri Anda. Mohon ubah perizinan galeri dan pilih \"Izinkan\" agar kami dapat mengambil foto Anda dari galeri."
+  },
+  "dialog_upload": {
+    "title_success": "Sukses!",
+    "description_success": "Proses selesai! Tekan tombol 'Konfirmasi' untuk melanjutkan",
+    "title_failed": "Gagal!",
+    "description_failed": "Gagal memproses data! Periksa semua data yang Anda masukkan. Tekan tombol 'Konfirmasi' untuk melanjutkan"
+  },
+  "bottomsheet_addons": {
+    "title_info_pending": "Ada permintaan ekstra nih. ",
+    "title_approved": "Yeay! Semua ekstra sudah dibayar",
+    "description_approved": "Semua ekstra sudah disetujui oleh pelanggan. Sekarang, anterin pelanggan terhormat kemanapun!",
+    "title_half_approved": "Yeay! Sebagian ekstra sudah dibayar",
+    "description_half_approved": "Sebagian ekstra sudah disetujui oleh pelanggan. Sekarang, anterin pelanggan terhormat kemanapun!",
+    "title_rejected": "Yah! Ekstra ditolak...",
+    "description_rejected": "Pengajuan ekstra ngga diterima oleh pelanggan. Anda bisa ajukan lagi atau selesaikan pesanan ini."
+  },
+  "bottomsheet_quitapp": {
+    "title": "Yakin mau keluar aplikasi?",
+    "description": "Kamu yakin ingin keluar dari aplikasi?. Kamu bisa kembali kapan aja kok!",
+    "button_accepted": "Iya, keluar",
+    "button_declined": "Kembali ke aplikasi"
+  },
+
+  "navbar_main": {
+    "1": "Beranda",
+    "2": "Profil",
+    "3": "Pengaturan"
+  },
+  "page_dashboard": {
+    "header_hello": "Hai,",
+    "header_user": "Sobat Gercep",
+    "header_order": "Orderan",
+    "header_balance": "Saldo",
+    "header_topup": "Top up",
+    "body_label_incomingorder": "Pesanan masuk",
+    "body_label_incomingorderseeall": "Lihat semua",
+    "body_label_allincomingorder": "Semua pesanan masuk",
+    "body_label_yourtask": "Tugas kamu",
+    "body_label_yourtaskseeall": "Lihat semua",
+    "body_label_allyourtask": "Semua tugas"
+  },
+  "page_photoeditor": {
+    "header": "Atur posisi foto",
+    "button_rotate": "Putar",
+    "button_flip": "Balik",
+    "button_reset": "Atur ulang",
+    "button_accept": "Pakai foto ini"
+  },
+  "page_maps_navigation": {
+    "loading_polyline": "Menginisasi rute, harap tunggu sebentar.",
+    "loading_mylocation": "Memperbarui lokasi kamu, harap tunggu sebentar."
+  },
+  "page_waiting": {
+    "activationstatus_header": "Status aktivasi",
+    "activationstatus_title": "Pengajuan aktivasi layanan sedang diproses",
+    "activationstatus_description": "Data dan layananmu sedang diperiksa. Kamu akan mendapat notifikasi setelah verifikasi selesai.",
+    "activationstatus_title_2": "Aktivasi layanan ditolak",
+    "activationstatus_description_2": "Kamu belum bisa mengaktivasi layanan ini. Harap cek dan lengkapi dokumen kamu, ya.",
+    "activationstatus_title_3": "Waduh, layanan kamu ditangguhkan!",
+    "activationstatus_description_3": "Kamu tidak bisa menerima order pada layanan ini karena layanan ditangguhkan. Tunggu masa penangguhan selesai, ya."
+  },
+  "page_comingsoon": {
+    "header": "Akan datang",
+    "title": "Lagi disiapin buat kamu!",
+    "description": "Halaman ini masih dalam pengembangan. Tungguin ya, bakal ada yang keren banget sebentar lagi."
+  },
+  "page_error": {
+    "title": "Oops, terjadi masalah nih di aplikasi :(",
+    "dashboard_button": "Beranda"
+  },
+  "page_dana_terms": {
+    "header": "Integrasi DANA"
+  },
+  "page_dana_success": {
+    "header": "Integrasi DANA",
+    "description": "Yeay! Berhasil terhubung ke DANA.",
+    "description_2": "Sekarang transaksi jadi lebih cepat dan tanpa ribet!"
+  },
+
+  "status_id_card": {
+    "pending": "Proses verifikasi...",
+    "verified": "Terverifikasi",
+    "rejected": "Gagal",
+    "no_data": "Belum ada data"
+  },
+  "dialog_permission_extra": {
+    "header_warning": "Peringatan",
+    "description_click_blue": "Harap klik tombol berwarna biru"
+  },
+  "bottomsheet_cancel_order": {
+    "title": "Yakin batalkan pesanan?",
+    "description": "Tinggal sedikit lagi lho! Yakin mau batalkan pesanan sekarang?"
+  },
+  "bottomsheet_create_order": {
+    "title_connected": "Yeay! Terhubung dengan mitra!",
+    "description_connected": "Si Gercep telah menerima pesanan. Tinggal selangkah lagi untuk mengonfirmasi pesananmu.",
+    "button_payment": "Lanjut pembayaran",
+    "title_busy": "Yahh.. mitra sedang sibuk.",
+    "description_busy": "Sepertinya data yang kamu cari belum ada. Coba cek lagi atau coba pencarian lainnya.",
+    "button_search_other": "Cari mitra lainnya",
+    "title_voucher_invalid": "Ups, Voucher tidak memenuhi syarat penggunaan.",
+    "description_voucher_invalid_default": "Kamu bisa memilih voucher lainnya atau lanjutkan tanpa voucher",
+    "title_area_size": "Ukuran area",
+    "button_area_room": "Berdasarkan luas ruang",
+    "button_room_count": "Berdasarkan jumlah ruang",
+    "title_set_size": "Masukkan luas area",
+    "desc_set_size": "Luas dihitung per m²",
+    "title_set_room": "Masukkan jumlah ruang",
+    "desc_set_room": "Satu petak ruangan dihitung 15 m²",
+    "unit_m2": "m²",
+    "unit_room": "ruang",
+    "title_invalid_val": "Nilai tidak valid",
+    "desc_invalid_val": "Anda tidak diizinkan menetapkan nilai {value}."
+  },
+  "bottomsheet_id_card": {
+    "title_success": "Yeay, verifikasi kartu identitas sudah berhasil!",
+    "description_success": "Kartu identitasmu sudah terkonfirmasi. Sekarang kamu bisa menggunakan fitur Darurat.",
+    "title_failed": "Ups, verifikasi kartu identitas belum berhasil",
+    "description_failed": "Pastikan foto identitas jelas dan data benar serta sesuai, lalu coba ulangi ya.",
+    "button_complete": "Lengkapi kartu identitas"
+  },
+  "bottomsheet_media": {
+    "title_add_media": "Tambahkan media",
+    "button_send_location": "Kirim lokasi"
+  },
+  "bottomsheet_datetime": {
+    "title_date": "Pilih tanggal",
+    "title_time": "Pilih waktu",
+    "title_reschedule": "Ubah jadwal",
+    "button_set_date": "Tetapkan tanggal",
+    "invalid_date_title": "Tanggal tidak valid",
+    "invalid_date_desc": "Tanggal minimal adalah {date}.",
+    "invalid_time_title": "Waktu tidak valid",
+    "invalid_time_desc": "Waktu minimal adalah {time}.",
+    "invalid_schedule_title": "Jadwal tidak valid",
+    "invalid_schedule_desc": "Jadwal minimal adalah {datetime}."
+  },
+  "bottomsheet_image_picker": {
+    "title": "Tambah foto",
+    "invalid_format": "Satu atau beberapa file yang dipilih memiliki format tidak valid. Format yang diperbolehkan: {allowed}"
+  },
+
+  "layout_widgets": {
+    "select_one": "Pilih Salah Satu",
+    "preview_photo": "Pratinjau foto",
+    "refreshing_page": "Menyegarkan halaman",
+    "payout_empty_title": "Data pendapatan belum tersedia",
+    "payout_empty_desc": "Hasil kerja kamu akan otomatis tercatat setelah transaksi selesai.",
+    "promo_empty_desc": "Belum ada promo yang tersedia, nih.",
+    "history_progress_empty_desc": "Pesanan yang sedang kamu kerjain akan muncul di sini.",
+    "history_scheduled_empty_desc": "Pesanan terjadwal kamu akan muncul di sini.",
+    "add_ons_title_notify": "Ada pengajuan biaya ekstra nih buat pesananmu",
+    "add_ons_button_see_all": "Lihat semua ekstra",
+    "add_ons_account_deleted": "Akun terhapus",
+    "add_ons_title_confirm_cancel": "Lanjut tanpa ekstra",
+    "add_ons_title_confirm_pay": "pembayaran ekstra",
+    "add_ons_desc_confirm_cancel": "Apakah kamu yakin akan melanjutkan tanpa ekstra?",
+    "add_ons_desc_confirm_pay": "Pastikan kamu setuju dengan biaya ekstra ini.",
+    "add_ons_button_cancel_yes": "Yakin",
+    "add_ons_button_pay_yes": "Iya, bayar",
+    "add_ons_header_payment": "Pembayaran ekstra",
+    "add_ons_total_platform_fee": "Total biaya platform",
+    "add_ons_status_rejected": "Pembayaran ditolak",
+    "add_ons_total_payment": "Total pembayaran",
+    "add_ons_button_see": "Lihat",
+    "create_order_label_location": "Lokasi",
+    "create_order_location_unset": "Lokasi belum ditentukan",
+    "create_order_label_mitra": "Mitra",
+    "create_order_label_distance": "Jarak",
+    "create_order_delete_all_photos": "Hapus semua",
+    "create_order_info_title": "Informasi pesanan",
+    "create_order_button_add_area": "Tambah area",
+    "create_order_label_area_type": "Tipe Area",
+    "create_order_hint_room": "Ruang {index}",
+    "create_order_label_area_size": "Luas Area",
+    "create_order_hint_set_size": "Atur luas",
+    "create_order_delete_area_title": "Hapus area",
+    "create_order_delete_area_desc": "Kamu yakin nggak mau bersihin area ini?",
+    "create_order_label_date": "Tanggal",
+    "create_order_label_time": "Waktu",
+    "create_order_time_tooltip": "Waktu minimal adalah {minutes} menit dari waktu saat ini.\nWaktu diperbarui otomatis saat mencapai batas minimal.",
+    "create_order_label_notes": "Catatan",
+    "create_order_hint_notes": "Tambahkan catatan...",
+    "create_order_photo_area_title": "Foto kondisi area",
+    "create_order_label_reparation_type": "Jenis reparasi",
+    "create_order_button_add_part": "Tambah bagian",
+    "create_order_hint_reparation_part": "Tulis bagian yang diperbaiki...",
+    "create_order_delete_part_title": "Hapus bagian",
+    "create_order_delete_part_desc": "Kamu yakin nggak mau bengkelin bagian ini?",
+    "create_order_label_vehicle_type": "Tipe/model kendaraan",
+    "create_order_hint_vehicle_type": "Tulis merk dan modelnya...",
+    "create_order_photo_vehicle_title": "Foto kendaraan",
+    "distance_format": "Jarak {distance} km",
+    "label_schedule": "Jadwal",
+    "waiting_partner_confirmation": "Menunggu konfirmasi mitra",
+    "label_area": "Area",
+    "no_notes": "Tidak ada catatan",
+    "dana_integration": "Integrasi DANA",
+    "connect": "Hubungkan",
+    "balance_colon": "Saldo: ",
+    "order_detail_sub": "Rincian pesanan",
+    "total_order_cost": "Total biaya pesanan",
+    "no_data": "Tidak ada data",
+    "detail_price_order_title": "Detail Biaya Pesanan",
+    "other_costs": "Biaya lainnya",
+    "reschedule_rejected_title": "Perubahan jadwal belum dapat diproses",
+    "reschedule_approved_title": "Perubahan jadwal disetujui",
+    "reschedule_rejected_desc": "Mitra lagi ada jadwal lain nih, jadi jadwal masih tetap.",
+    "reschedule_approved_desc": "Jadwal telah diperbarui sesuai permintaanmu.",
+    "old_schedule": "Jadwal lama",
+    "new_schedule": "Jadwal baru",
+    "voucher_discount": "Diskon {value}",
+    "enjoy_promo": "Nikmati Promo",
+    "voucher_saved_discount": "Yeay! Dapat diskon {discount}",
+    "special_discount_sub": "Dapatkan potongan harga spesial",
+    "confirm_finish_order_title": "Yakin ingin menyelesaikan pesanan?",
+    "confirm_finish_order_desc": "Anda masih memiliki ekstra yang belum dibayar. Jika Anda ingin melanjutkan, maka ekstra akan otomatis ditolak.",
+    "rating_partner_title": "Gimana pelayanan mitra kami? Kasih rating yuk!",
+    "button_send_rating": "Kirim rating",
+    "button_later": "Nanti saja",
+    "rating_empty_title": "Rating kosong.",
+    "rating_empty_desc": "Kamu belum kasih rating bintang nih. Harap beri rating dulu, ya.",
+    "rating_question": "Apa yang bikin kamu puas?",
+    "hint_type_message": "Ketik pesan..."
+  },
+  "global_pages": {
+    "address_not_found": "Alamat tidak ditemukan!",
+    "camera_position_empty": "Posisi Kamera Kosong",
+    "update_title": "Pembaruan",
+    "force_update_header": "Pembaruan diperlukan.",
+    "force_update_description": "Aplikasi membutuhkan pembaruan terbaru saat ini untuk dapat menjalankan fungsi dengan baik, dan peningkatan stabilitas serta perbaikan masalah. Segera perbarui aplikasi kamu, ya!",
+    "button_update": "Perbarui",
+    "has_update_header": "Ada pembaruan aplikasi, nih!",
+    "has_update_description": "Sistem mendeteksi ada versi terbaru dari aplikasi kamu saat ini! Yuk, perbarui dulu!",
+    "update_version_info": "Versi kamu: {current}\nVersi terbaru: {latest}",
+    "wrong_config_header": "Konfigurasi kamu salah!",
+    "wrong_config_description": "Tipe build aplikasi dengan konfigurasi flavor tidak sesuai!\nKamu mungkin menjalankan atau membangun aplikasi dengan tipe build Staging atau Production, namun konfigurasi Firebase yang digunakan bertentangan dengan tipe build. Coba cek lagi, ya!",
+    "wrong_config_info": "Aplikasi Production: {prod}\nKonfigurasi Firebase: {firebase}",
+    "current_address": "Alamat saat ini",
+    "pick_via_map": "Pilih lewat peta",
+    "current_location": "Lokasi saat ini",
+    "your_current_location": "Lokasimu saat ini",
+    "search_destination_hint": "Cari lokasi tujuanmu...",
+    "no_saved_address": "Belum ada alamat tersimpan",
+    "unrecognized_service": "Layanan tidak dikenali",
+    "unsupported_service": "Layanan tidak didukung",
+    "get_coordinate_failed_title": "Gagal mendapatkan titik koordinat.",
+    "get_coordinate_failed_desc": "Sistem tidak bisa mendapatkan titik koordinat untuk posisi {position}.",
+    "search_empty_title": "Pencarian kosong",
+    "search_empty_desc": "Ketik alamat di bilah pencarian untuk memulai pencarian",
+    "url_unavailable": "URL tidak tersedia"
+  },
+  "dashboard_pages": {
+    "posts_welcome": "Selamat datang, {name}!",
+    "posts_title": "Semua post",
+    "posts_section_title": "Post teratas",
+    "posts_see_all": "Lihat semua",
+    "posts_info_title": "Informasi post",
+    "posts_info_description": "Ada {count} post yang bisa kamu jelajahi.",
+    "posts_info_loading": "Informasi post sedang dimuat.",
+    "posts_info_unavailable": "Informasi post belum tersedia.",
+    "posts_search_hint": "Cari post...",
+    "posts_number": "POST #{id}",
+    "posts_empty_description": "Belum ada post yang bisa ditampilkan.",
+    "posts_failed_description": "Post belum berhasil dimuat. Periksa koneksi lalu coba lagi.",
+    "header_help_sub": "Butuh bantuan cepat? Kami selalu GERCEP!",
+    "connect_dana": "Hubungkan DANA",
+    "top_up": "Top Up",
+    "service_anterin_motor": "Anterin pakai motor",
+    "service_anterin_mobil": "Anterin pakai mobil",
+    "service_bersihin": "Bersihin",
+    "service_bengkelin": "Bengkelin",
+    "complete_id_card": "Lengkapi kartu identitas",
+    "unbinding_title": "Yakin putuskan koneksi?",
+    "unbinding_desc": "Setelah diputuskan, kamu nggak bisa memesan layanan apapun sampai akun dihubungkan lagi."
+  }
+}

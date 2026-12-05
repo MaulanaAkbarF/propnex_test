@@ -1,0 +1,113 @@
+{
+  "bottomsheet_badrequest": {
+    "title": "Permintaan kamu belum lengkap nih.",
+    "description": "Server nggak bisa memproses permintaan kamu. Coba cek data kamu lagi ya!",
+    "title_update_failed": "Gagal memperbarui data."
+  },
+  "bottomsheet_badrequest_emergency": {
+    "title": "Fitur belum bisa diakses",
+    "description": "Anda harus mendaftar setidaknya 1 layanan untuk dapat menggunakan layanan ini."
+  },
+  "bottomsheet_unauthorized": {
+    "title": "Yah... Sesi kamu telah habis nih.",
+    "description": "Login ulang yuk untuk bisa proses permintaan kamu lagi!"
+  },
+  "bottomsheet_accountblocked": {
+    "title": "Akun anda sedang ditangguhkan",
+    "description": "Akun anda sedang dibatasi. Untuk sementara, anda tidak bisa masuk"
+  },
+  "bottomsheet_schedulingconflict": {
+    "title": "Yakin tetap terima pesanan?",
+    "description": "Kamu sudah punya jadwal di hari yang sama.  Pastikan waktunya tidak bertabrakan, ya."
+  },
+  "bottomsheet_unprocessableentity": {
+    "title": "Hmm, Data kamu gak ketemu",
+    "description": "Sepertinya data yang kamu cari belum ada. Coba cek lagi atau coba pencarian lainnya."
+  },
+  "bottomsheet_unprocessableentity_profile": {
+    "title": "Lengkapin data kamu dulu ya!",
+    "description": "Biar bisa lanjut jadi mitra, isi dulu data profil kamu yang masih kosong, ya."
+  },
+  "bottomsheet_orderconflictandcancelled": {
+    "title": "Wah, pesanan ini tidak bisa Anda terima saat ini",
+    "description": "Anda tidak bisa menerima pesanan ini karena Anda sudah menerima pesanan Anterin. Selesaikan dulu, ya."
+  },
+  "bottomsheet_loginpenalty": {
+    "title": "Salah Lagi... Coba Nanti yaa!",
+    "description": "Akses kamu jadi dibatasin nih. Sabar yaa... Kamu bisa coba lagi dalam 10 menit ke depan."
+  },
+  "bottomsheet_otprequestlimited": {
+    "title": "Request dibatasin nih!",
+    "description": "Harap tunggu ya, kamu bisa minta kode OTP lagi setelah 1 menit"
+  },
+  "bottomsheet_otprequestfailed": {
+    "title": "Ups, Nomornya Salah Nih!!",
+    "description": "Pastikan nomor yang kamu masukkan benar dan aktif, ya. Biar kode OTP-nya bisa masuk."
+  },
+  "bottomsheet_invalidotp": {
+    "title": "Ups, kode OTP-nya salah nih!",
+    "description": "Pastikan kode yang kamu masukkan benar dan terbaru, ya."
+  },
+  "bottomsheet_expiredotp": {
+    "title": "OTP udah kedaluarsa nih!",
+    "description": "Coba ajuin permintaan kode OTP lagi ya buat dapetin kode OTP baru"
+  },
+  "bottomsheet_orderfinish": {
+    "title": "Belum bisa diselesaikan dulu ya",
+    "description": "Masih ada transaksi ekstra yang belum dikonfirmasi pelanggan. Anda bisa selesaikan pesanan setelah semuanya beres."
+  },
+  "bottomsheet_arrivetoofar": {
+    "title": "Lokasi mitra masih jauh",
+    "description": "Kamu masih cukup jauh dari lokasi. Dekati lokasi dulu ya supaya status bisa diperbarui."
+  },
+  "bottomsheet_comingsoon": {
+    "title": "Maaf, Lagi ada pembaruan",
+    "description": "Sistem baru diupdate biar makin lancar jaya. Tungguin bentar ya, aplikasinya bakal makin gercep."
+  },
+  "bottomsheet_timeoutexception": {
+    "title": "Prosesnya butuh waktu lama",
+    "description": "Kayaknya proses ini butuh lebih banyak waktu. Coba refresh atau tunggu sebentar, ya."
+  },
+  "bottomsheet_networkexception": {
+    "title": "Yaah, Koneksi kamu putus",
+    "description": "Kita nggak bisa nyambung ke internet. Cek dulu sinyal atau Wi-Fi kamu ya, habis itu coba lagi."
+  },
+  "bottomsheet_servererrorexception": {
+    "title": "Ups… Sistemnya nge-freeze!",
+    "description": "Sistem tiba-tiba bermasalah. Data kamu aman, kok. Coba buka lagi, ya."
+  },
+  "bottomsheet_generalerror": {
+    "title": "Waduh, sepertinya terjadi masalah :(",
+    "description": "Maaf atas ketidaknyamannya ya, kita akan coba perbaiki secepat mungkin!"
+  },
+  "bottomsheet_networkerror": {
+    "title": "Koneksi internet terputus",
+    "description": "Server tidak dapat memproses permintaan Anda"
+  },
+  "bottomsheet_security_location_spoofing": {
+    "title": "Lokasi Tiruan Terdeteksi",
+    "description": "Kami mendeteksi adanya fitur lokasi tiruan (Mock Location) atau aplikasi pemalsu lokasi aktif di perangkat Anda.",
+    "detected_apps": "Aplikasi terdeteksi: {apps}",
+    "instruction": "Harap nonaktifkan fitur lokasi tiruan pada pengaturan opsi pengembang (Developer Options) atau hapus aplikasi pemalsu lokasi sebelum membuka kembali aplikasi."
+  },
+  "bottomsheet_security_time_spoofing": {
+    "title": "Waktu Perangkat Tidak Sesuai",
+    "description": "Waktu atau tanggal pada perangkat Anda terdeteksi tidak sesuai atau diubah secara manual.",
+    "instruction": "Harap aktifkan opsi 'Waktu & Tanggal Otomatis' pada pengaturan sistem perangkat Anda sebelum membuka kembali aplikasi."
+  },
+  "bottomsheet_security_vpn": {
+    "title": "Koneksi VPN Terdeteksi",
+    "description": "Kami mendeteksi koneksi VPN sedang aktif di perangkat Anda.",
+    "instruction": "Demi keamanan transaksi dan keakuratan data, harap nonaktifkan koneksi VPN sebelum menggunakan aplikasi."
+  },
+  "bottomsheet_security_device_binding": {
+    "title": "Aplikasi Kloning Terdeteksi",
+    "description": "Aplikasi terdeteksi dijalankan melalui aplikasi pengganda atau kloning.",
+    "instruction": "Harap gunakan aplikasi resmi yang diunduh langsung dari toko aplikasi resmi."
+  },
+  "bottomsheet_security_general_threat": {
+    "title": "Peringatan Keamanan Perangkat",
+    "description": "Terdeteksi potensi risiko keamanan pada perangkat Anda ({threat}).",
+    "instruction": "Harap pastikan lingkungan perangkat Anda aman sebelum membuka kembali aplikasi."
+  }
+}
