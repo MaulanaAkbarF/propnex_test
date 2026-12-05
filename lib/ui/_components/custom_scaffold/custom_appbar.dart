@@ -155,7 +155,7 @@ AppBar appBarWidget({
         padding: showBackButton != null && showBackButton ? EdgeInsets.zero : EdgeInsets.only(left: paddingPageMid * 0.8),
           child: CText(
             text: enableCapitalize == true ? title.capitalizeFirstWord : title,
-            style: titleBodyStyle,
+            style: titleBodyStyle ?? TextStyles.semiLarge(context).copyWith(fontWeight: FontWeight.w600),
           ),
       ) : titleBody,
     titleSpacing: titleBody != null ? 0 : 5,

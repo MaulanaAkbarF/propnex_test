@@ -165,7 +165,10 @@ flutter:
     - assets/translations/id/exception.json
     - assets/translations/id/auth.json
     - assets/translations/id/main_global.json
+    - assets/translations/id/posts.json
     - assets/translations/id/setting.json
+    - assets/translations/en/posts.json
+    - assets/translations/ja/posts.json
 
 
   fonts:

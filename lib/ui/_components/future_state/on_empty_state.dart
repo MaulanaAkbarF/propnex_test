@@ -1,4 +1,5 @@
-﻿import 'package:easy_localization/easy_localization.dart';
+﻿import 'package:boilerplate_2026/core/constant_values/constant_asset.dart';
+import 'package:easy_localization/easy_localization.dart';
 import 'package:flutter/material.dart';
 
 import '../../../core/constant_values/constant_int_and_double.dart';
@@ -34,7 +35,7 @@ class OnEmptyState extends StatelessWidget {
       ),
       child: Row(
         children: [
-          loadImageAssetSVG(path: "assets/image/on_boarding_1.svg", width: iconBtnBig, height: iconBtnBig),
+          loadImageAssetPNG(path: imgEmptyPhotoPlaceholderPNG, width: iconBtnBig, height: iconBtnBig),
           RowDivider(space: spaceMid),
           Expanded(
             child: Column(

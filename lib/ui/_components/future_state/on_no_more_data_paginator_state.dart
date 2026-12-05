@@ -24,7 +24,7 @@ class OnNoMoreDataPaginatorState extends StatelessWidget {
   Widget build(BuildContext context) {
     return Column(
       children: [
-        loadImageAssetSVG(path: iconLogoSVG, width: iconBtnVeryBig * 1.5, height: iconBtnVeryBig * 1.5),
+        loadImageAssetPNG(path: imgEmptyPhotoPlaceholderPNG, width: iconBtnVeryBig * 1.5, height: iconBtnVeryBig * 1.5),
         ColumnDivider(space: spaceVeryNear),
         CText(text: response ?? context.tr('card_emptystate.title'), maxLines: 1, style: TextStyles.semiLarge(context).copyWith(
           color: ThemeColors.primary(context),

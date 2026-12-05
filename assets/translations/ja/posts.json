@@ -1,0 +1,43 @@
+{
+  "button_global": {
+    "proccess": "処理中",
+    "proccessing": "処理中"
+  },
+  "info_global": {
+    "warning_validatorfilldata": "入力してください",
+    "warning_validationinputcharacter": "{inputLength}文字以上で入力してください",
+    "warning_validationinputmaxcharacter": "{inputLength}文字以内で入力してください"
+  },
+  "dashboard_pages": {
+    "posts_title": "投稿",
+    "posts_search_hint": "投稿を検索",
+    "posts_info_description": "投稿は{count}件あります。",
+    "posts_info_unavailable": "投稿情報を取得できません。",
+    "posts_info_loading": "投稿情報を読み込み中...",
+    "posts_welcome": "ようこそ、{name}さん",
+    "posts_info_title": "投稿情報",
+    "posts_section_title": "最近の投稿",
+    "posts_see_all": "すべて表示",
+    "posts_failed_description": "投稿を読み込めませんでした。",
+    "posts_empty_description": "投稿はまだありません。"
+  },
+  "posts": {
+    "create_title": "投稿を作成",
+    "edit_title": "投稿を編集",
+    "detail_title": "投稿の詳細",
+    "posts_number": "投稿 #{id}",
+    "title_label": "タイトル",
+    "body_label": "本文",
+    "title_hint": "投稿のタイトルを入力",
+    "body_hint": "投稿の本文を入力",
+    "user_number": "ユーザーID: {id}",
+    "create_button": "作成",
+    "edit_button": "編集",
+    "delete_button": "削除",
+    "save_button": "保存",
+    "cancel_button": "戻る",
+    "delete_title": "投稿を削除",
+    "delete_description": "この投稿を削除してもよろしいですか？",
+    "copy_success": "投稿をコピーしました"
+  }
+}

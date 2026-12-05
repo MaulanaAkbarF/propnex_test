@@ -4,6 +4,13 @@ const Map<String, List<String>> filesPerLocale = {
     'auth.json',
     'exception.json',
     'main_global.json',
+    'posts.json',
     'setting.json',
+  ],
+  'en': [
+    'posts.json',
+  ],
+  'ja': [
+    'posts.json',
   ],
 };

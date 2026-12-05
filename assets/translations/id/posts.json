@@ -1,0 +1,34 @@
+{
+  "dashboard_pages": {
+    "posts_title": "Postingan",
+    "posts_search_hint": "Cari postingan",
+    "posts_info_description": "Terdapat {count} postingan.",
+    "posts_info_unavailable": "Informasi postingan belum tersedia.",
+    "posts_info_loading": "Memuat informasi postingan...",
+    "posts_welcome": "Selamat datang, {name}",
+    "posts_info_title": "Informasi Postingan",
+    "posts_section_title": "Postingan Terbaru",
+    "posts_see_all": "Lihat semua",
+    "posts_failed_description": "Postingan gagal dimuat.",
+    "posts_empty_description": "Belum ada postingan."
+  },
+  "posts": {
+    "create_title": "Buat Postingan",
+    "edit_title": "Edit Postingan",
+    "detail_title": "Detail Postingan",
+    "posts_number": "Postingan #{id}",
+    "title_label": "Judul",
+    "body_label": "Isi Postingan",
+    "title_hint": "Tulis judul postingan",
+    "body_hint": "Tulis isi postingan",
+    "user_number": "ID Pengguna: {id}",
+    "create_button": "Buat",
+    "edit_button": "Edit",
+    "delete_button": "Hapus",
+    "save_button": "Simpan",
+    "cancel_button": "Kembali",
+    "delete_title": "Hapus Postingan",
+    "delete_description": "Apakah Anda yakin ingin menghapus postingan ini?",
+    "copy_success": "Postingan berhasil disalin"
+  }
+}

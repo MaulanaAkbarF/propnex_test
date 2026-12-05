@@ -81,15 +81,22 @@ class PaginatorPageState<T> extends State<PaginatorPage<T>> with AutomaticKeepAl
     final bool showSkeleton = loading && data.isEmpty;
     final int itemCount = showSkeleton ? 8 : data.length;
     Widget body = ListView(
-      shrinkWrap: true,
       padding: widget.padding,
       clipBehavior: widget.clipBehavior ?? Clip.hardEdge,
       children: [
         ...widget.prefixChildren.map((child) => Skeleton.keep(child: child)),
         ...List.generate(itemCount, (index) {
-          if (showSkeleton) return widget.itemBuilder.call(index, null, []);
+          final childWidget = Skeletonizer(
+            enabled: showSkeleton,
+            enableSwitchAnimation: true,
+            child: widget.itemBuilder.call(
+              index,
+              showSkeleton ? null : data[index],
+              showSkeleton ? [] : data,
+            ),
+          );
+          if (showSkeleton) return childWidget;
 
-          final childWidget = widget.itemBuilder.call(index, data[index], data);
           if (widget.useStaggeredAnimation) {
             return StaggeredListItem(
               key: ValueKey('staggered_${data[index].hashCode}_$index'),
@@ -106,18 +113,11 @@ class PaginatorPageState<T> extends State<PaginatorPage<T>> with AutomaticKeepAl
 
     if (_hasFailed && data.isEmpty) {
       body = ListView(
-        shrinkWrap: true,
         padding: widget.padding ?? EdgeInsets.symmetric(horizontal: paddingPageMid, vertical: paddingNear),
         children: [
           ...widget.prefixChildren,
           OnFailedState(onTap: () => loadData(true)),
         ],
-      );
-    } else {
-      body = Skeletonizer(
-        enabled: showSkeleton,
-        enableSwitchAnimation: true,
-        child: body,
       );
     }
 

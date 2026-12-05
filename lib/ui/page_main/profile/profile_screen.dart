@@ -1,7 +1,10 @@
+import 'dart:io';
+
 import 'package:easy_localization/easy_localization.dart';
 import 'package:flutter/material.dart';
 import 'package:provider/provider.dart';
 
+import '../../../core/constant_values/constant_asset.dart';
 import '../../../core/constant_values/constant_int_and_double.dart';
 import '../../../core/state_management/providers/_settings/appearance_provider.dart';
 import '../../../core/state_management/providers/auth/user_provider.dart';
@@ -57,10 +60,10 @@ class ProfileScreen extends StatelessWidget {
         return ListView(
           children: [
             ColumnDivider(space: spaceFar),
-            LoadCircleImage(imageUrl: user?.avatarUrl ?? "", radius: 50, usePhotoView: true),
+            LoadCircleImage(imageUrl: user?.avatarUrl ?? "", fileImage: File(avatarDummy), radius: 50, usePhotoView: true),
             ColumnDivider(space: spaceMid),
             CText(
-              text: user?.name?.trim().isNotEmpty == true ? user?.name ?? "Guest" : context.tr('auth.profile_name_fallback'),
+              text: user?.name?.trim().isNotEmpty == true ? user?.name ?? "PropNex" : context.tr('auth.profile_name_fallback'),
               align: TextAlign.center,
               maxLines: 1,
               style: TextStyles.large(context).copyWith(fontWeight: FontWeight.bold),

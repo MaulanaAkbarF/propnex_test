@@ -10,8 +10,10 @@ const String iconLogoPNG = 'assets/icon/logo.png';
 const String iconLogoSVG = 'assets/icon/logo.svg';
 const String iconLogoNoBgSVG = 'assets/icon/logo_no_bg.svg';
 const String iconBack = 'assets/icon/icon_back.svg';
+const String iconAdd = 'assets/icon/icon_add.svg';
 const String iconArrowUp = 'assets/icon/icon_arrow_up.svg';
 const String iconDashboard = 'assets/icon/icon_dashboard.svg';
+const String iconGoogle = 'assets/icon/icon_google.png';
 /// Tambahkan path Icon/Menu lainnya
 
 

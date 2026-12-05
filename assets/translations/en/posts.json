@@ -1,0 +1,43 @@
+{
+  "button_global": {
+    "proccess": "Processing",
+    "proccessing": "Processing"
+  },
+  "info_global": {
+    "warning_validatorfilldata": "Please fill in this field",
+    "warning_validationinputcharacter": "Please enter at least {inputLength} characters",
+    "warning_validationinputmaxcharacter": "Please enter no more than {inputLength} characters"
+  },
+  "dashboard_pages": {
+    "posts_title": "Posts",
+    "posts_search_hint": "Search posts",
+    "posts_info_description": "There are {count} posts.",
+    "posts_info_unavailable": "Post information is unavailable.",
+    "posts_info_loading": "Loading post information...",
+    "posts_welcome": "Welcome, {name}",
+    "posts_info_title": "Post Information",
+    "posts_section_title": "Recent Posts",
+    "posts_see_all": "See all",
+    "posts_failed_description": "Posts could not be loaded.",
+    "posts_empty_description": "There are no posts yet."
+  },
+  "posts": {
+    "create_title": "Create Post",
+    "edit_title": "Edit Post",
+    "detail_title": "Post Details",
+    "posts_number": "Post #{id}",
+    "title_label": "Title",
+    "body_label": "Post body",
+    "title_hint": "Write a post title",
+    "body_hint": "Write the post body",
+    "user_number": "User ID: {id}",
+    "create_button": "Create",
+    "edit_button": "Edit",
+    "delete_button": "Delete",
+    "save_button": "Save",
+    "cancel_button": "Back",
+    "delete_title": "Delete Post",
+    "delete_description": "Are you sure you want to delete this post?",
+    "copy_success": "Post copied"
+  }
+}

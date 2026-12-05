@@ -13,9 +13,9 @@ import '../../../core/services/app_lifecycle/app_lifecycle_global_services.dart'
 import '../../../core/services/firebase/firebase_messaging.dart';
 import '../../../core/state_management/providers/_settings/appearance_provider.dart';
 import '../../../core/state_management/providers/_settings/permission_provider.dart';
-import '../../../core/state_management/providers/auth/user_provider.dart';
 import '../../../core/state_management/providers/_utilities/location_provider.dart';
 import '../../../core/state_management/providers/_utilities/main_navbar_provider.dart';
+import '../../../core/state_management/providers/auth/user_provider.dart';
 import '../../../core/utilities/functions/add_logs_func.dart';
 import '../../../core/utilities/functions/logger_func.dart';
 import '../../../core/utilities/functions/media_query_func.dart';

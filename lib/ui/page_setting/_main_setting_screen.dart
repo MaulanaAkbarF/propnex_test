@@ -1,4 +1,3 @@
-import 'package:boilerplate_2026/ui/page_main/profile/profile_screen.dart';
 import 'package:boilerplate_2026/ui/page_setting/permission_setting_screen.dart';
 import 'package:boilerplate_2026/ui/page_setting/preference_setting_screen.dart';
 import 'package:boilerplate_2026/ui/page_setting/security_setting_screen.dart';
@@ -103,28 +102,28 @@ class MainSettingScreen extends StatelessWidget {
             decoration: BoxDecoration(color: ThemeColors.primaryLowFillTransparent(context), borderRadius: BorderRadius.circular(radiusTriangle)),
             child: Column(
               children: [
-                _button(context: context, label: context.tr('setting_pages.account_setting'), image: loadImageAssetSVG(path: iconLogoSVG),
-                    onTap: () => startScreenSwipe(context, ProfileScreen())),
-                ColumnDivider(),
-                _button(context: context, label: context.tr('setting_pages.appearance'), image: loadImageAssetSVG(path: iconLogoSVG),
+                // _button(context: context, label: context.tr('setting_pages.account_setting'), image: loadImageAssetSVG(path: iconAdd),
+                //     onTap: () => startScreenSwipe(context, ProfileScreen())),
+                // ColumnDivider(),
+                _button(context: context, label: context.tr('setting_pages.appearance'), image: loadImageAssetSVG(path: iconAdd),
                     onTap: () => startScreenSwipe(context, AppearanceSettingScreen())),
                 ColumnDivider(),
-                _button(context: context, label: context.tr('setting_pages.preference'), image: loadImageAssetSVG(path: iconLogoSVG),
+                _button(context: context, label: context.tr('setting_pages.preference'), image: loadImageAssetSVG(path: iconAdd),
                     onTap: () => startScreenSwipe(context, PreferenceSettingScreen())),
                 ColumnDivider(),
-                _button(context: context, label: '${context.tr('setting_pages.notification')}${provider.isActive ? " - 🔵DEV" : ''}', image: loadImageAssetSVG(path: iconLogoSVG),
+                _button(context: context, label: '${context.tr('setting_pages.notification')}${provider.isActive ? " - 🔵DEV" : ''}', image: loadImageAssetSVG(path: iconAdd),
                     onTap: () => startScreenSwipe(context, NotificationSettingScreen())),
                 ColumnDivider(),
-                _button(context: context, label: context.tr('setting_pages.permission'), image: loadImageAssetSVG(path: iconLogoSVG),
+                _button(context: context, label: context.tr('setting_pages.permission'), image: loadImageAssetSVG(path: iconAdd),
                     onTap: () => startScreenSwipe(context, PermissionSettingScreen())),
                 ColumnDivider(),
                 if (provider.isActive)...[
-                  _button(context: context, label: '${context.tr('setting_pages.security')} - 🔵DEV', image: loadImageAssetSVG(path: iconLogoSVG),
+                  _button(context: context, label: '${context.tr('setting_pages.security')} - 🔵DEV', image: loadImageAssetSVG(path: iconAdd),
                       onTap: () => startScreenSwipe(context, SecuritySettingScreen())),
                   ColumnDivider(),
                   Column(
                     children: [
-                      _button(context: context, label: '${context.tr('setting_pages.app_log')} - 🔵DEV', image: loadImageAssetSVG(path: iconLogoSVG),
+                      _button(context: context, label: '${context.tr('setting_pages.app_log')} - 🔵DEV', image: loadImageAssetSVG(path: iconAdd),
                         onTap: () async {
                           final value = await SqfliteLogAppServices.getLogTableSize();
                           if (!context.mounted) return;
@@ -133,7 +132,7 @@ class MainSettingScreen extends StatelessWidget {
                         },
                       ),
                       ColumnDivider(),
-                      _button(context: context, label: '${context.tr('setting_pages.dev_options')} - 🔵DEV', image: loadImageAssetSVG(path: iconLogoSVG),
+                      _button(context: context, label: '${context.tr('setting_pages.dev_options')} - 🔵DEV', image: loadImageAssetSVG(path: iconAdd),
                         onTap: () {
                           startScreenSwipe(context, DevSettingScreen());
                         }
@@ -142,10 +141,10 @@ class MainSettingScreen extends StatelessWidget {
                     ],
                   )
                 ],
-                _button(context: context, label: context.tr('setting_pages.app_config'), image: loadImageAssetSVG(path: iconLogoSVG),
+                _button(context: context, label: context.tr('setting_pages.app_config'), image: loadImageAssetSVG(path: iconAdd),
                     onTap: () async => await openAppSettings()),
                 ColumnDivider(),
-                _button(context: context, label: "Logout", image: loadImageAssetSVG(path: iconLogoSVG),
+                _button(context: context, label: "Logout", image: loadImageAssetSVG(path: iconAdd),
                     onTap: () => UserProvider.read(context)?.logout(context: context)),
               ],
             ),

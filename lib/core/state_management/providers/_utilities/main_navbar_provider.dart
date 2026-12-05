@@ -61,22 +61,13 @@ class MainNavbarProvider extends ChangeNotifier{
 
   void setSelectedIndex(BuildContext context, int index){
     _selectedIndex = index;
-    _systemUiOverlayStyle = getSystemUIOverlay(context);
+    // _systemUiOverlayStyle = getSystemUIOverlay(context);
   }
 
   SystemUiOverlayStyle getSystemUIOverlay(BuildContext context){
-    if (_selectedIndex == 0) {
-      return setSystemUIOverlayStyle(
-        context,
-        SystemUIOverlayStyle.TRANSPARENT,
-        iconBrightness: Brightness.light,
-        type: Platform.isIOS ? SystemUIOverlayType.TOP : SystemUIOverlayType.SHOWALL,
-        showNavigation: Platform.isIOS ? false : true
-      );
-    }
     return setSystemUIOverlayStyle(
       context,
-      SystemUIOverlayStyle.TRANSPARENT,
+      SystemUIOverlayStyle.SURFACE,
       iconBrightness: Brightness.dark,
       type: Platform.isIOS ? SystemUIOverlayType.TOP : SystemUIOverlayType.SHOWALL,
       showNavigation: Platform.isIOS ? false : true
